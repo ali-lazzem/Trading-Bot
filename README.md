@@ -45,7 +45,3 @@
 **💸 Fee Assumption:**
 
   The script assumes a 0.1% trading fee per transaction. Adjustable via the fee variable.
-
-  
-  python-dotenv
-
